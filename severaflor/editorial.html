@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Severa Flor · Floristería en Bogotá | Flores a Domicilio con Actitud</title>
+<meta name="description" content="Floristería en Bogotá con diseño floral de autor: ramos de rosas, bouquets, cajas florales y arreglos para toda ocasión. Flores a domicilio el mismo día. Pide por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Severa Flor · Floristería en Bogotá | Flores a Domicilio con Actitud">
+<meta property="og:description" content="Floristería en Bogotá con diseño floral de autor: ramos de rosas, bouquets, cajas florales y arreglos para toda ocasión. Flores a domicilio el mismo día. Pide por WhatsApp.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=80">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:100;backdrop-filter:blur(10px)}
+.nrow{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{text-decoration:none;line-height:1.1}
+.logo .l1{display:block;font-weight:900;font-size:19px;letter-spacing:2px}
+.logo .l2{display:block;font-size:9px;letter-spacing:3px}
+.nlinks{display:flex;gap:22px;align-items:center}
+.nlinks a{text-decoration:none;font-size:13.5px;font-weight:600;letter-spacing:.4px}
+.ncta{padding:10px 20px;border-radius:100px}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;overflow:hidden}
+.hero-img{position:absolute;inset:0;background-size:cover;background-position:center}
+.hin{position:relative;z-index:2;padding-top:70px;padding-bottom:70px}
+.pre{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(44px,8.5vw,96px);line-height:.98;margin-bottom:22px}
+.sub{font-size:clamp(16px,2vw,20px);max-width:520px;margin-bottom:34px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;font-weight:700;font-size:15px;padding:16px 34px;border-radius:100px;text-decoration:none;transition:.2s}
+section{padding:84px 0}
+.shead{max-width:760px;margin-bottom:46px}
+.eye{font-size:12px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;margin-bottom:12px}
+.shead h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05}
+.sd{margin-top:14px;font-size:16.5px;max-width:640px}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prod{border-radius:18px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}
+.prod:hover{transform:translateY(-6px)}
+.ph{aspect-ratio:1/1.05;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.prod:hover .ph img{transform:scale(1.06)}
+.pi{padding:18px 18px 20px;flex:1;display:flex;flex-direction:column}
+.pi h3{font-size:17px;margin-bottom:6px}
+.pi p{font-size:13px;flex:1;line-height:1.55}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+.price{font-size:12.5px}
+.price b{font-size:16px}
+.mini-cta{font-size:12.5px;font-weight:700;text-decoration:none;padding:9px 16px;border-radius:100px;white-space:nowrap;transition:.2s}
+.under{margin-top:30px;font-size:15px}
+.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why .wn{font-size:15px;font-weight:900;letter-spacing:1px;margin-bottom:12px}
+.why h3{font-size:17.5px;margin-bottom:8px}
+.why p{font-size:13.5px;line-height:1.6}
+.ogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.oca{display:block;text-decoration:none;border-radius:18px;padding:28px 26px;transition:.25s}
+.oca:hover{transform:translateY(-5px)}
+.oca h3{font-size:19px;margin-bottom:8px}
+.oca p{font-size:13.5px;line-height:1.6;margin-bottom:16px}
+.oca .go{font-size:12.5px;font-weight:700;letter-spacing:.5px}
+.opgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.op{border-radius:18px;padding:26px}
+.op blockquote{font-size:14.5px;line-height:1.65;margin-bottom:16px}
+.op figcaption{font-size:12.5px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.stgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.st .sn{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;margin-bottom:14px}
+.st h3{font-size:16.5px;margin-bottom:7px}
+.st p{font-size:13.5px;line-height:1.6}
+.fwrap{max-width:780px}
+.faq{border-radius:14px;margin-bottom:12px;overflow:hidden}
+.faq summary{cursor:pointer;padding:19px 24px;font-weight:700;font-size:15.5px;list-style:none;position:relative;padding-right:50px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;transition:.2s}
+.faq[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq p{padding:0 24px 20px;font-size:14.5px;line-height:1.65}
+footer{padding:64px 0 40px;text-align:center}
+.fl1{font-size:26px;font-weight:900;letter-spacing:3px}
+.fl2{font-size:10.5px;letter-spacing:3px;margin:10px 0 24px}
+.fsoc{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.fsoc a{text-decoration:none;font-size:13.5px;font-weight:700;letter-spacing:1px}
+.fmeta{font-size:13.5px;margin-bottom:8px}
+.fmeta a{font-weight:700;text-decoration:none}
+.fcp{font-size:11.5px;opacity:.55;margin-top:16px}
+.waf{position:fixed;right:22px;bottom:22px;z-index:200;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(0,0,0,.3);text-decoration:none;transition:.2s}
+.waf:hover{transform:scale(1.08)}
+.waf svg{width:29px;height:29px}
+.marquee{overflow:hidden;white-space:nowrap;padding:16px 0}
+.mq{display:inline-block;animation:mq 22s linear infinite;font-weight:900;font-size:15px;letter-spacing:4px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.lema-static{text-align:center;padding:26px 22px;font-size:13px;letter-spacing:5px;font-weight:700}
+@media(max-width:1020px){.pgrid,.wgrid,.stgrid{grid-template-columns:1fr 1fr}.ogrid,.opgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+  .pgrid,.wgrid,.stgrid,.ogrid,.opgrid{grid-template-columns:1fr}
+  .nlinks a:not(.ncta){display:none}
+  section{padding:56px 0}
+  .hero{min-height:78vh}
+}
+
+:root{--pk:#FF0F7B;--ink:#0c0c0c;--soft:#5c5c58;--bg:#ffffff;--bg2:#f7f6f3;--bd:#e8e6e1}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',serif;color:var(--ink);font-weight:600}
+i{font-style:italic;color:var(--pk)}
+nav{background:rgba(255,255,255,.92);border-bottom:1px solid var(--bd)}
+.logo .l1{color:var(--ink);font-family:'Playfair Display',serif;font-weight:700}
+.logo .l2{color:var(--pk)}
+.nlinks a{color:var(--ink)}.nlinks a:hover{color:var(--pk)}
+.ncta{background:var(--ink);color:#fff!important}
+.ncta:hover{background:#333}
+.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,.96) 32%,rgba(255,255,255,.62) 62%,rgba(255,255,255,.15))}
+.pre{color:var(--pk)}
+.hero h1{font-weight:600;letter-spacing:0}
+.sub{color:var(--soft)}
+.b1{background:var(--ink);color:#fff}.b1:hover{background:#333;transform:translateY(-2px)}
+.b2{border:1.5px solid var(--ink);color:var(--ink)}.b2:hover{background:var(--ink);color:#fff}
+.lema-static{color:var(--soft);border-bottom:1px solid var(--bd)}
+.eye{color:var(--pk)}
+.altsec{background:var(--bg2)}
+.sd,.pi p,.why p,.oca p,.op blockquote,.st p,.faq p,.under{color:var(--soft)}
+.prod{background:#fff;border:1px solid var(--bd)}
+.prod:hover{box-shadow:0 16px 44px rgba(12,12,12,.09)}
+.pi h3{font-size:18px}
+.price{color:var(--soft)}.price b{color:var(--ink)}
+.mini-cta{background:var(--ink);color:#fff}
+.mini-cta:hover{background:var(--pk)}
+.under a{color:var(--pk)}
+.why .wn{color:var(--pk)}
+.oca{background:#fff;border:1px solid var(--bd)}
+.oca:hover{box-shadow:0 14px 38px rgba(12,12,12,.08)}
+.oca .go{color:var(--pk)}
+.oca.sober{background:var(--bg2)}
+.op{background:#fff;border:1px solid var(--bd);border-left:3px solid var(--pk)}
+.op blockquote{font-family:'Playfair Display',serif;font-style:italic;font-size:15.5px}
+.op figcaption{color:var(--ink)}
+.st .sn{background:var(--ink);color:#fff}
+.faq{background:#fff;border:1px solid var(--bd)}
+.faq summary{color:var(--ink)}.faq summary::after{color:var(--pk)}
+footer{background:var(--ink)}
+.fl1{color:#fff;font-family:'Playfair Display',serif}.fl1 i{color:var(--pk)}
+.fl2{color:#cfcfc9}
+.fsoc a{color:#ddd}.fsoc a:hover{color:var(--pk)}
+.fmeta{color:#a9a9a2}.fmeta a{color:#fff}
+.fcp{color:#888}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Florist", "name": "Severa Flor Floristería", "description": "Floristería en Bogotá de diseño floral contemporáneo: ramos de rosas, bouquets de autor, cajas florales y arreglos para toda ocasión, con entrega a domicilio el mismo día.", "slogan": "Flores con actitud. Diseños que impactan.", "telephone": "+57-320-200-5973", "address": {"@type": "PostalAddress", "addressLocality": "Bogotá", "addressCountry": "CO"}, "areaServed": {"@type": "City", "name": "Bogotá"}, "priceRange": "$$", "sameAs": ["https://www.instagram.com/floreria_severa_flor/", "https://www.tiktok.com/@floreria.severa.flor", "https://www.facebook.com/profile.php?id=100083943632130", "https://www.rappi.com.co/tiendas/900489693-floreriaseveraflor-mt-enc"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Hacen entregas el mismo día en Bogotá?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Los pedidos confirmados en la mañana se entregan el mismo día en Bogotá. Para horas exactas o zonas alejadas, escríbenos por WhatsApp y coordinamos."}}, {"@type": "Question", "name": "¿Cómo hago mi pedido?", "acceptedAnswer": {"@type": "Answer", "text": "Todo por WhatsApp: eliges el arreglo (o nos cuentas la ocasión), lo personalizamos contigo, pagas por transferencia o Nequi y coordinamos la entrega."}}, {"@type": "Question", "name": "¿Puedo personalizar mi arreglo?", "acceptedAnswer": {"@type": "Answer", "text": "Siempre. Flores, colores, tamaño, empaque y dedicatoria: cada diseño se puede ajustar a lo que quieres decir."}}, {"@type": "Question", "name": "¿Me envían foto del arreglo antes de entregarlo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Verificamos cada arreglo antes del envío y te compartimos foto, para que sepas exactamente qué va a llegar."}}, {"@type": "Question", "name": "¿Manejan arreglos de condolencias con urgencia?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Sabemos que estos momentos no dan espera: escríbenos y priorizamos la entrega con el cuidado que la ocasión merece."}}]}</script>
+<!-- GA4: descomentar y poner el ID real al publicar
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
+</head>
+<body>
+
+<nav>
+  <div class="wrap nrow">
+    <a class="logo" href="#top"><span class="l1">SEVERA <i>FLOR</i></span><span class="l2">FLORISTERÍA · BOGOTÁ</span></a>
+    <div class="nlinks">
+      <a href="#catalogo">Catálogo</a><a href="#ocasiones">Ocasiones</a><a href="#porque">Nosotros</a><a href="#proceso">Proceso</a><a href="#faq">Preguntas</a>
+      <a class="ncta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20pedir%20un%20arreglo" target="_blank" rel="noopener">Pedir ahora</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-img" style="background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=80')"></div>
+  <div class="wrap hin">
+    <p class="pre">Floristería en Bogotá · Entrega el mismo día</p>
+    <h1>NO ENVÍES<br>CUALQUIER <i>RAMO.</i></h1>
+    <p class="sub">Haz que lo recuerde. Diseño floral de autor con flores frescas, entregado hoy en Bogotá.</p>
+    <div class="ctas">
+      <a class="btn b1" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20pedir%20un%20arreglo" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+      <a class="btn b2" href="#catalogo">Ver catálogo</a>
+    </div>
+  </div>
+</header>
+
+<div class="lema-static">FLORES CON ACTITUD &nbsp;·&nbsp; DISEÑOS QUE IMPACTAN</div>
+
+<section id="catalogo">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Catálogo</p><h2>Los que <i>impactan</i></h2>
+    <p class="sd">Diseños de autor con flores frescas seleccionadas. Cada uno se personaliza contigo por WhatsApp.</p></div>
+    <div class="pgrid">
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=1200&q=80" alt="Ramo Severo: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Ramo Severo</h3>
+          <p>24 rosas que no piden permiso. El clásico, pero con carácter.</p>
+          <div class="row">
+            <span class="price">Desde $<b>189.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Ramo%20Severo" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1469259943454-aa100abba749?auto=format&fit=crop&w=1200&q=80" alt="Caja Impacto: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Caja Impacto</h3>
+          <p>Caja floral de autor: volumen, contraste y cero timidez.</p>
+          <div class="row">
+            <span class="price">Desde $<b>165.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Caja%20Impacto" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=1200&q=80" alt="Girasoles con Actitud: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Girasoles con Actitud</h3>
+          <p>Sol en estado puro. Para alegrar sin preguntar.</p>
+          <div class="row">
+            <span class="price">Desde $<b>135.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Girasoles%20con%20Actitud" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=1200&q=80" alt="Bouquet de Autor: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Bouquet de Autor</h3>
+          <p>Diseño único, armado a mano. No existe otro igual.</p>
+          <div class="row">
+            <span class="price">Desde $<b>210.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Bouquet%20de%20Autor" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=1200&q=80" alt="Tulipanes Statement: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Tulipanes Statement</h3>
+          <p>Menos es más, cuando el más es este.</p>
+          <div class="row">
+            <span class="price">Desde $<b>175.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Tulipanes%20Statement" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80" alt="Jardín en Rosa: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Jardín en Rosa</h3>
+          <p>Tonos fucsia y rosa en un solo golpe de vista.</p>
+          <div class="row">
+            <span class="price">Desde $<b>145.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Jard%C3%ADn%20en%20Rosa" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?auto=format&fit=crop&w=1200&q=80" alt="Blanco Puro: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Blanco Puro</h3>
+          <p>Elegancia silenciosa. Para acompañar, agradecer o despedir.</p>
+          <div class="row">
+            <span class="price">Desde $<b>155.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Blanco%20Puro" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article>
+      <article class="prod">
+        <div class="ph"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=1200&q=80" alt="Mini Severa: arreglo floral de Severa Flor, floristería en Bogotá" loading="lazy"></div>
+        <div class="pi">
+          <h3>Mini Severa</h3>
+          <p>Un detalle pequeño con la actitud completa.</p>
+          <div class="row">
+            <span class="price">Desde $<b>85.000</b></span>
+            <a class="mini-cta" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20el%20Mini%20Severa" target="_blank" rel="noopener">Lo quiero</a>
+          </div>
+        </div>
+      </article></div>
+    <p class="under">¿Quieres algo que no está aquí? <a href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20un%20dise%C3%B1o%20personalizado" target="_blank" rel="noopener">Diseñamos tu arreglo desde cero</a>.</p>
+  </div>
+</section>
+
+<section id="porque" class="altsec">
+  <div class="wrap">
+    <div class="shead"><p class="eye">¿Por qué Severa Flor?</p><h2>Los detalles bonitos abundan.<br>Los <i>inolvidables</i> no.</h2></div>
+    <div class="wgrid"><div class="why"><div class="wn">01</div><h3>Diseño de autor</h3><p>Nada de producción en masa: cada arreglo se compone a mano, con intención y equilibrio.</p></div><div class="why"><div class="wn">02</div><h3>Flores frescas, seleccionadas</h3><p>Elegimos flor por flor antes de usarla. No entregamos nada que no regalaríamos.</p></div><div class="why"><div class="wn">03</div><h3>Rapidez real</h3><p>Pedidos por WhatsApp, respuesta ágil y entrega el mismo día en Bogotá.</p></div><div class="why"><div class="wn">04</div><h3>Lo que ves es lo que llega</h3><p>Fotografías reales y verificación final antes del envío. Cero sorpresas.</p></div></div>
+  </div>
+</section>
+
+<section id="ocasiones">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Ocasiones</p><h2>Sea lo que sea, <i>que se note</i></h2>
+    <p class="sd">Amor, celebración, gratitud o despedida: cada ocasión tiene su propio lenguaje floral.</p></div>
+    <div class="ogrid">
+      <a class="oca" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20amor%20y%20aniversario" target="_blank" rel="noopener">
+        <h3>Amor y aniversario</h3><p>Las flores hablan. Que las tuyas digan algo.</p><span class="go">Cotizar por WhatsApp</span>
+      </a>
+      <a class="oca" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20cumplea%C3%B1os" target="_blank" rel="noopener">
+        <h3>Cumpleaños</h3><p>Que el detalle suene tan fuerte como la celebración.</p><span class="go">Cotizar por WhatsApp</span>
+      </a>
+      <a class="oca" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20graduaciones%20y%20logros" target="_blank" rel="noopener">
+        <h3>Graduaciones y logros</h3><p>Los triunfos se celebran con flores a la altura.</p><span class="go">Cotizar por WhatsApp</span>
+      </a>
+      <a class="oca" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20nacimientos" target="_blank" rel="noopener">
+        <h3>Nacimientos</h3><p>Bienvenidas que se recuerdan toda la vida.</p><span class="go">Cotizar por WhatsApp</span>
+      </a>
+      <a class="oca" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20eventos%20empresariales" target="_blank" rel="noopener">
+        <h3>Eventos empresariales</h3><p>Decoración floral y arreglos corporativos con identidad.</p><span class="go">Cotizar por WhatsApp</span>
+      </a>
+      <a class="oca sober" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20busco%20flores%20para%20condolencias" target="_blank" rel="noopener">
+        <h3>Condolencias</h3><p>Acompañar también es un arte. Lo hacemos con respeto y puntualidad.</p><span class="go">Cotizar por WhatsApp</span>
+      </a></div>
+  </div>
+</section>
+
+<section class="altsec">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Opiniones</p><h2>Lo dicen los que <i>regalaron</i></h2></div>
+    <div class="opgrid"><figure class="op"><blockquote>El ramo llegó igualito a la foto, y la persona que lo recibió no dejó de hablar de él en una semana.</blockquote><figcaption>Laura M.</figcaption></figure><figure class="op"><blockquote>Pedí a las 10 de la mañana y a las 3 ya estaba entregado. El diseño no parecía de floristería tradicional, mucho mejor.</blockquote><figcaption>Andrés P.</figcaption></figure><figure class="op"><blockquote>Necesitaba unas flores de condolencias urgentes y lo manejaron con una delicadeza total. Muy agradecida.</blockquote><figcaption>Camila R.</figcaption></figure></div>
+  </div>
+</section>
+
+<section id="proceso">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Proceso de compra</p><h2>De tu idea a su puerta, <i>hoy</i></h2></div>
+    <div class="stgrid"><div class="st"><div class="sn">1</div><h3>Elige o inspírate</h3><p>Mira el catálogo o cuéntanos la ocasión: te proponemos el diseño.</p></div><div class="st"><div class="sn">2</div><h3>Escríbenos por WhatsApp</h3><p>Personaliza flores, tamaño, empaque y dedicatoria en minutos.</p></div><div class="st"><div class="sn">3</div><h3>Paga fácil y seguro</h3><p>Transferencia, Nequi o el medio que prefieras. Te confirmamos al instante.</p></div><div class="st"><div class="sn">4</div><h3>Recibe el mismo día</h3><p>Entregamos en Bogotá con foto de confirmación al momento de la entrega.</p></div></div>
+  </div>
+</section>
+
+<section class="altsec" id="cobertura">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Cobertura</p><h2>Entregamos en toda <i>Bogotá</i></h2>
+    <p class="sd">Chapinero · Usaquén · Suba · Engativá · Teusaquillo · Salitre · Fontibón · Kennedy · Centro · Cedritos · y toda Bogotá. Entregas el mismo día para pedidos confirmados en la mañana. También coordinamos alrededores por WhatsApp.</p></div>
+    <div class="ctas" style="justify-content:flex-start"><a class="btn b1" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20coordinar%20una%20entrega" target="_blank" rel="noopener">Programar mi entrega</a></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="shead"><p class="eye">Preguntas frecuentes</p><h2>Todo claro, <i>sin espinas</i></h2></div>
+    <div class="fwrap"><details class="faq"><summary>¿Hacen entregas el mismo día en Bogotá?</summary><p>Sí. Los pedidos confirmados en la mañana se entregan el mismo día en Bogotá. Para horas exactas o zonas alejadas, escríbenos por WhatsApp y coordinamos.</p></details><details class="faq"><summary>¿Cómo hago mi pedido?</summary><p>Todo por WhatsApp: eliges el arreglo (o nos cuentas la ocasión), lo personalizamos contigo, pagas por transferencia o Nequi y coordinamos la entrega.</p></details><details class="faq"><summary>¿Puedo personalizar mi arreglo?</summary><p>Siempre. Flores, colores, tamaño, empaque y dedicatoria: cada diseño se puede ajustar a lo que quieres decir.</p></details><details class="faq"><summary>¿Me envían foto del arreglo antes de entregarlo?</summary><p>Sí. Verificamos cada arreglo antes del envío y te compartimos foto, para que sepas exactamente qué va a llegar.</p></details><details class="faq"><summary>¿Manejan arreglos de condolencias con urgencia?</summary><p>Sí. Sabemos que estos momentos no dan espera: escríbenos y priorizamos la entrega con el cuidado que la ocasión merece.</p></details></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fl1">SEVERA <i>FLOR</i></div>
+    <div class="fl2">FLORES CON ACTITUD · DISEÑOS QUE IMPACTAN</div>
+    <div class="fsoc"><a href="https://www.instagram.com/floreria_severa_flor/" target="_blank" rel="noopener">Instagram</a> <a href="https://www.tiktok.com/@floreria.severa.flor" target="_blank" rel="noopener">TikTok</a> <a href="https://www.facebook.com/profile.php?id=100083943632130" target="_blank" rel="noopener">Facebook</a> <a href="https://www.rappi.com.co/tiendas/900489693-floreriaseveraflor-mt-enc" target="_blank" rel="noopener">Rappi</a></div>
+    <div class="fmeta">WhatsApp <a href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20pedir%20un%20arreglo">+57 320 200 5973</a> · Bogotá, Colombia</div>
+    <div class="fcp">© Severa Flor Floristería · Bogotá</div>
+  </div>
+</footer>
+
+<a class="waf" href="https://wa.me/573202005973?text=Hola%20Severa%20Flor%2C%20quiero%20pedir%20un%20arreglo" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 2.9C8.8 2.9 2.9 8.8 2.9 16c0 2.3.6 4.6 1.8 6.6L2.8 29l6.6-1.8c1.9 1.1 4.2 1.7 6.5 1.7 7.2 0 13.1-5.9 13.1-13.1S23.2 2.9 16 2.9zm0 23.9c-2 0-4-.5-5.7-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4c-1.1-1.8-1.7-3.8-1.7-5.9C5 9.9 9.9 5 16 5s11 4.9 11 11-4.9 10.8-11 10.8zm6-8.1c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2.1-.4 0-.6-.1-.2-.8-1.8-1-2.5-.3-.6-.5-.5-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.7 5.8 5.2.8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.6-.4z"/></svg></a>
+
+</body>
+</html>
